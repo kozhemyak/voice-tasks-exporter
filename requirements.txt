@@ -1,0 +1,4 @@
+telethon>=1.36
+groq>=0.11
+click>=8.1
+python-dotenv>=1.0
